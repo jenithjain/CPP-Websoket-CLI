@@ -1,0 +1,25 @@
+# Root BUILD.gn file
+
+# Build the main executable
+group("default") {
+  deps = [
+    "//src:websocket_client",
+  ]
+}
+
+# Build tests
+group("tests") {
+  testonly = true
+  deps = [
+    "//tests:websocket_tests",
+  ]
+}
+
+# Build everything
+group("all") {
+  testonly = true
+  deps = [
+    ":default",
+    ":tests",
+  ]
+}

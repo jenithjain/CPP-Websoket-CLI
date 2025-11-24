@@ -1,0 +1,25 @@
+# Test BUILD file
+
+executable("websocket_tests") {
+  testonly = true
+  
+  sources = [
+    "websocket_tests.cpp",
+    "test_helpers.h",
+    "../src/websocket_client.cpp",
+    "../src/websocket_client.h",
+  ]
+  
+  include_dirs = [ 
+    ".",
+    "../src",
+  ]
+  
+  libs = [
+    "boost_system",
+    "boost_thread",
+    "ssl",
+    "crypto",
+    "pthread",
+  ]
+}

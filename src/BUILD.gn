@@ -1,0 +1,22 @@
+# Main source BUILD file
+
+executable("websocket_client") {
+  sources = [
+    "main.cpp",
+    "websocket_client.cpp",
+    "websocket_client.h",
+    "cli_handler.cpp",
+    "cli_handler.h",
+  ]
+  
+  include_dirs = [ "." ]
+  
+  # Link against required libraries
+  libs = [
+    "boost_system",
+    "boost_thread",
+    "ssl",
+    "crypto",
+    "pthread",
+  ]
+}

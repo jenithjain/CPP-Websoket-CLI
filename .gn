@@ -1,0 +1,9 @@
+# Root build configuration
+buildconfig = "//build/BUILDCONFIG.gn"
+
+# Secondary source root (for third-party dependencies if needed)
+secondary_source = ""
+
+# Default build arguments
+default_args = {
+}
